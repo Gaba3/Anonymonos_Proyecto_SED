@@ -391,12 +391,12 @@ $sql = "SELECT id, nombre, descripcion, precio, imagen FROM productos
  
 1. Abrir `http://<IP-de-la-VM>/login.php`.
 2. En el campo **Correo** escribir la carga maliciosa, y en **Contraseña** cualquier texto:
-```
 
 ![Bypass de login con inyección SQL](public/assets/evidencias/bypass_login_1.png)
 
 *Figura 1. Acceso al panel de administrador usando un comando de SQL sin la contraseña.*
 
+```
 Correo:     admin@eltornillo.local' -- -
 Contraseña: loquesea
 ```
